@@ -22,8 +22,8 @@ Assembly docs for Opulo's main products are linked below –
   </a>
 
   <a href="feeder8/index.html">
-    <img src="img/feeder-gold-no-spoolglow.webp" width="150px"><br/>
-    8mm Feeder
+    <img src="img/all-feeders-smallest.webp" width="118px"><br/>
+    Feeders v2
   </a>
 
 </div>
