@@ -21,17 +21,18 @@ Assemblies for `8mm-Feeder` and `12mm-Feeder` are the same, however, It is impor
 
 1. Place `peel-gear-top-1u` into `peel-pivot-1u`. Ensure that the raised bump on `peel-pivot-1u` is aligned with the indentation on `peel-gear-top-1u`.
 
-    ![]
+    ![](img/pg-asm-1.webp)
 
 2. Insert `M3x14mm-flat-head` through `peel-pivot-1u` to secure the `peel-gear-top-1u` into the assembly. Hand-tighten until peel-gear-top-1u is secure but can spin freely.
 
-    ![]
+    ![](img/pg-asm-2.webp)
 
 ## `pick-window` Assembly
 
 1. Insert `double-torsion-spring` into `pick-window`. Pull the wire of the spring over the plastic to secure. 
 
-    ![]
+    ![](img/pw-asm-1.webp)
+    ![](img/pw-asm-2.webp)
 
 ## `8mm-Feeder` Assembly
 
